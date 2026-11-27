@@ -1,5 +1,6 @@
 import { Provider } from '@angular/core';
 
+import { DEFAULT_JSON_MODEL_OPTIONS, JSON_MODEL_OPTIONS, JsonModelOptions } from './models';
 import { JsonModelService } from './services/json-model.service';
 import { ArrayMapper } from './services/mappers/array-mapper.service';
 import { BooleanMapper } from './services/mappers/boolean-mapper.service';
@@ -28,10 +29,6 @@ export function provideJsonModel(options: JsonModelOptions = {}): Provider[] {
     provideMicroAttributeMapper(DefaultMapper),
     provideMicroAttributeMapper(BooleanMapper),
     ResourceGraphService,
+    { provide: JSON_MODEL_OPTIONS, useValue: { ...DEFAULT_JSON_MODEL_OPTIONS, ...options } },
   ];
-}
-
-export interface JsonModelOptions {
-  useDateMapper?: boolean;
-  useDateTimeMapper?: boolean;
 }
