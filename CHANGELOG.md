@@ -1,3 +1,10 @@
+## [8.0.2](https://github.com/cognizone/ng-cognizone/compare/v8.0.1...v8.0.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **json-model:** add keepUnknownAttributes option to prevent crashing when attributes are not present in application profile ([795a177](https://github.com/cognizone/ng-cognizone/commit/795a17729a6e44ba766cd9f90e50e8f4dd8cfca5))
+
 ## [8.0.1](https://github.com/cognizone/ng-cognizone/compare/v8.0.0...v8.0.1) (2026-11-26)
 
 
